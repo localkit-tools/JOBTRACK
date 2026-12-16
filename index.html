@@ -668,6 +668,134 @@ tbody tr:hover {
         align-items: flex-start;
       }
     }
+
+
+/* ===== JOBTRACK PREMIUM DASHBOARD UPGRADE ===== */
+
+:root {
+  --purple: #6847ed;
+  --purple-dark: #5133cf;
+  --purple-light: #f0ecff;
+  --bg: #f6f7fc;
+  --text: #20213a;
+  --muted: #777b91;
+  --border: #e9eaf2;
+  --white: #ffffff;
+}
+
+body {
+  background: #f6f7fc;
+  color: #20213a;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.sidebar {
+  background: #ffffff;
+  border-right: 1px solid #e9eaf2;
+  box-shadow: 4px 0 24px rgba(30, 25, 70, 0.025);
+}
+
+.brand-icon {
+  background: linear-gradient(135deg, #7958f5, #5133cf);
+  box-shadow: 0 6px 15px rgba(104, 71, 237, 0.25);
+}
+
+.nav-link {
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background: #f5f2ff;
+  color: #6847ed;
+}
+
+.nav-link.active {
+  background: #f0ecff;
+  color: #5133cf;
+}
+
+.main {
+  padding-top: 38px;
+}
+
+.topbar {
+  margin-bottom: 38px;
+}
+
+h1 {
+  color: #20213a;
+  font-weight: 800;
+}
+
+.stat-card,
+.panel,
+.table-panel {
+  background: #ffffff;
+  border: 1px solid #e9eaf2;
+  border-radius: 18px;
+  box-shadow: 0 5px 22px rgba(34, 30, 75, 0.035);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(34, 30, 75, 0.075);
+}
+
+.stat-icon {
+  background: #f0ecff;
+  color: #6847ed;
+  border-radius: 12px;
+}
+
+.stat-value {
+  color: #20213a;
+  font-weight: 800;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #7958f5, #6040df);
+  border-radius: 11px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-btn:hover {
+  background: linear-gradient(135deg, #6847ed, #5133cf);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(104, 71, 237, 0.2);
+}
+
+.panel-heading h2,
+.section-title {
+  color: #20213a;
+  font-weight: 750;
+}
+
+.search-box,
+.filter-box {
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.search-box:focus,
+.filter-box:focus {
+  border-color: #7958f5;
+  box-shadow: 0 0 0 3px rgba(104, 71, 237, 0.09);
+}
+
+.status {
+  border-radius: 20px;
+  font-weight: 700;
+}
+
+table tbody tr:hover {
+  background: #faf9ff;
+}
+
+.footer {
+  color: #898ba0;
+}
+   
   </style>
 </head>
 
